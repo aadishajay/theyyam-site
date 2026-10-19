@@ -14,6 +14,15 @@ export const featured = {
 
 export const latest: JournalCard[] = [
   {
+    "slug": "how-to-reach-kannur-for-theyyam",
+    "img": "blog/how-to-reach-kannur-for-theyyam.jpg",
+    "alt": "A shrine ground at night with a palm-leaf flagstaff, lights and devotees at the edge",
+    "width": 600,
+    "height": 400,
+    "k": "Planning · 8 min",
+    "title": "How to reach Kannur for Theyyam: by air, train and bus"
+  },
+  {
     "slug": "kaliyattam-2027",
     "img": "blog/kaliyattam-2027.jpg",
     "alt": "A Theyyam in red attire holding a flame, with devotees watching from behind",
