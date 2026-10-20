@@ -94,5 +94,5 @@ Kaliyattams are the busiest nights of the Theyyam year. With such crowds, it is 
 ::faq
 
 :::sources
-**Sources and further reading:** [Theyyam (Wikipedia)](https://en.wikipedia.org/wiki/Theyyam), [Theyyam types (Kerala Tourism)](https://keralatourism.org/bekal/theyyam-various-types.php). The 2027 list comes from our own research of published festival notices and captions, last updated 19 October 2026. Dates and details can change, and this article is for general understanding, not a definitive account.
+The 2027 list comes from our own research of published festival notices and captions, last updated 19 October 2026. Dates and details can change, and this article is for general understanding, not a definitive account.
 :::

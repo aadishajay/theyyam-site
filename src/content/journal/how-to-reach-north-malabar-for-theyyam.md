@@ -141,5 +141,5 @@ Long-distance buses run along the same coast. Karnataka and Kerala state buses a
 ::faq
 
 :::sources
-**Sources and further reading:** [Kannur International Airport (Wikipedia)](https://en.wikipedia.org/wiki/Kannur_International_Airport), [Shoranur–Mangalore section (Wikipedia)](https://en.wikipedia.org/wiki/Shoranur%E2%80%93Mangalore_section), [Kannur railway station (Wikipedia)](https://en.wikipedia.org/wiki/Kannur_railway_station), [Thalassery railway station (Wikipedia)](https://en.wikipedia.org/wiki/Thalassery_railway_station), [Yesvantpur–Kannur Express (Wikipedia)](https://en.wikipedia.org/wiki/Yesvantpur%E2%80%93Kannur_Express), [Mangala Lakshadweep Express (Wikipedia)](https://en.wikipedia.org/wiki/Mangala_Lakshadweep_Express), [Netravati Express (Wikipedia)](https://en.wikipedia.org/wiki/Netravati_Express), [KSRTC Bengaluru–Kannur sleeper (Deccan Herald)](https://deccanherald.com/india/karnataka/bengaluru/ksrtc-launches-bengaluru-kannur-non-ac-sleeper-bus-service-4100946). Flight routes and airport distances come from airline and aggregator listings that sometimes disagree, and several distances are straight-line. Confirm every schedule before booking.
+Flight routes and airport distances come from airline and aggregator listings that sometimes disagree, and several distances are straight-line. Confirm every schedule before booking.
 :::

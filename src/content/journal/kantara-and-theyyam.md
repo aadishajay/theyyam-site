@@ -89,5 +89,5 @@ That is a good thing, and it is also a reason to be careful. Please do not hunt 
 ::faq
 
 :::sources
-**Sources and further reading:** [Kantara (film), Wikipedia](https://en.wikipedia.org/wiki/Kantara_(film)), [Bhuta Kola, Wikipedia](https://en.wikipedia.org/wiki/Bhuta_Kola), [Panjurli, Wikipedia](https://en.wikipedia.org/wiki/Panjurli), [Theyyam, Wikipedia](https://en.wikipedia.org/wiki/Theyyam). Accounts of Bhoota Kola and Theyyam vary, and we relied on popular and encyclopedic sources, so please have a knowledgeable person review this before launch.
+Accounts of Bhoota Kola and Theyyam vary, and this article draws on popular and encyclopedic sources, so please treat it as general understanding.
 :::

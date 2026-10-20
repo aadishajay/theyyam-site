@@ -30,7 +30,7 @@ const ld = [
     {terms.map((t) => (
       <>
         <h2 id={slug(t.name)}>{t.name}</h2>
-        <p><Fragment set:html={t.html} />{t.source && <> <span style="font-size:13px;opacity:.75">Source: <a href={t.source.url} rel="noopener">{t.source.name}{t.source.url.includes('wikipedia') ? ' (Wikipedia)' : ''}</a>.</span></>}</p>
+        <p><Fragment set:html={t.html} /></p>
       </>
     ))}
     <div class="cta" style="margin-top:36px"><h3>Hear the stories in person</h3><p>Our guided trips explain each word and each deity as you see it. <a href={u('theyyams/')}>Browse the Theyyams</a> or enquire about a trip.</p><a class="btn" href={u('enquire.html')}>Enquire about a trip</a></div>

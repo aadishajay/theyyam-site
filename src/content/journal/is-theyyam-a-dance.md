@@ -91,5 +91,5 @@ Treat it as you would any act of worship. Dress modestly, keep your voice low, d
 ::faq
 
 :::sources
-**Sources and further reading:** [Theyyam (Wikipedia)](https://en.wikipedia.org/wiki/Theyyam), [Polika: Theyyam rituals](https://polika.co.in/en/article/kerala/culture/theyyam/theyyam-articles/theyyam-rituals/), [Kerala Folklore: Theyyam](https://keralafolklore.com/kerala-theyyam.html). The meaning of the word *attam* is a general reading, so please check it with a Malayalam speaker. This article is for general understanding, not a definitive account, and traditions vary by shrine and family.
+The meaning of the word *attam* is a general reading, so please check it with a Malayalam speaker. This article is for general understanding, not a definitive account, and traditions vary by shrine and family.
 :::

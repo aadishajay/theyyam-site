@@ -94,5 +94,5 @@ Then rest, and the evening belongs to the ritual.
 ::faq
 
 :::sources
-**Sources and further reading:** [Thalassery tourism (Kerala Tourism)](https://www.keralatourism.org/malabar/thalassery/136), [Municipal Stadium (Kerala Tourism)](https://www.keralatourism.org/thalassery/tourist-circuits/harbour-town/municipal-stadium), [Thalassery Stadium (Wikipedia)](https://en.wikipedia.org/wiki/Thalassery_Stadium), [How India's first Christmas cake was born in Thalassery (The South First)](https://thesouthfirst.com/web-stories/how-indias-first-christmas-cake-was-born-in-keralas-thalassery-in-1883/), [Mambally Bapu (The Better India)](https://www.thebetterindia.com/125658/kerala-mambally-bapu-thalasserry-india-christmas-cake/amp/), [Thalassery: The Heritage Town (Outlook Traveller)](https://www.outlookindia.com/traveller/ot-getaway-guides/thalassery_the_heritage_town/), [Muzhappilangad Beach (Kerala Tourism)](https://www.keralatourism.org/malabar/muzhappilangad-beach/115). Dates for the cake, the fort and the cricket ground differ between these sources, so please treat them as approximate. This article is for general understanding, not a definitive account.
+Dates for the cake, the fort and the cricket ground differ between published sources, so please treat them as approximate. This article is for general understanding, not a definitive account.
 :::

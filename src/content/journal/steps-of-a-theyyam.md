@@ -103,5 +103,5 @@ New to the words? See [Theyyam words explained](theyyam-glossary.html), and our 
 ::cta{title="See it with someone who knows the family" text="Our guided trips explain each step as it happens, so you can simply be present and listen." label="Enquire about a trip" spaced}
 
 :::sources
-**Sources and further reading:** [Theyyam](https://en.wikipedia.org/wiki/Theyyam), [Thottam Pattu](https://en.wikipedia.org/wiki/Thottam_Pattu), [Kerala Tourism: Theyyam performance](https://www.keralatourism.org/bekal/theyyam-performance.php), [Polika: Theyyam rituals](https://polika.co.in/en/article/kerala/culture/theyyam/theyyam-articles/theyyam-rituals/), [Kerala Folklore: Theyyam](https://keralafolklore.com/kerala-theyyam.html). Stage names and their order vary by shrine, family and deity. We also used Kerala Tourism’s “Dance of the Divine” ebook for the vellattam definition. Wikipedia and popular sources were used, and we could not open some scholarly articles, so please have a knowledgeable person review this before launch.
+Stage names and their order vary by shrine, family and deity. This guide draws on Wikipedia and popular sources rather than scholarly articles, so please treat it as general understanding.
 :::

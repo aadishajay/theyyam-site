@@ -71,7 +71,7 @@ const ld = [
         <h2>Quick answers</h2>
         {faq.map((f) => <details><summary><h3>{f.q}</h3></summary><p style="margin-top:0">{f.a}</p></details>)}
         <Cta style="margin-top:36px" title="Learn about the Theyyams with a local guide" text="Our guided trips explain each deity’s story as you see it, and are planned with you on enquiry. We never publish ritual dates or venues, and confirm the right nights with you closer to travel." />
-        <p class="srcs"><b>Sources and further reading:</b> {t.sources.map((s, i) => <>{i > 0 && ', '}<a href={s.url} rel="noopener">{s.name}{s.url.includes('wikipedia') ? ' (Wikipedia)' : ''}</a></>)}. Stories vary by shrine, family and teller; this is a general summary, not a definitive version.</p>
+        <p class="srcs">Stories vary by shrine, family and teller; this is a general summary, not a definitive version.</p>
       </div>
     </div>
     <section style="padding:48px 0 72px"><div class="w">
