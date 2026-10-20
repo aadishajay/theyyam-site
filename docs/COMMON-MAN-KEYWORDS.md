@@ -38,3 +38,36 @@ kannur airport theyyam, how to reach kannur from chennai / hyderabad / mumbai / 
 3. Safety FAQ and "Theyyam vs Bhoota Kola".
 4. Malayalam body text for the top deity pages.
 5. Search Console: check actual impressions for "temple", "near me" and spelling variants (kudi veeran vs kudiveeran).
+
+---
+
+# Part 2: searching like a normal person (Google India in Chrome, 2026-10-21)
+
+Method: typed 12 plain-language searches as a visitor would, and read the results page: "People also ask" (PAA), "Related searches" at the bottom, and who ranks. 12 queries: theyyam; theyyam kerala; how to watch theyyam in kannur; theyyam near me; theyyam tour from bangalore; is theyyam safe for tourists; best time to see theyyam in kerala; what to wear to theyyam; kannur theyyam package; can foreigners watch theyyam; plus the autocomplete work above.
+
+## Questions people ask (People also ask), grouped
+- **Where / how / when:** Where can I see Theyyam? How to attend Theyyam in Kannur? Where is the best place to watch Theyyam in Kerala? When can I watch/witness Theyyam in Kannur? Where does Theyyam happen in Kannur? What are the timings for Theyyam in Kannur?
+- **Cost / booking:** How much do Theyyam tours cost? Is there a Theyyam show in Kannur? (people think "show")
+- **Visitor basics:** What to wear to Theyyam? What should female tourists wear in Kerala? How long does Theyyam last? What happens during Theyyam? Is Theyyam safe for tourists? Can foreigners watch Theyyam, and for free? Can I participate in Theyyam rituals as part of a cultural trip?
+- **Curiosity:** What is the concept of Theyyam? Which district is famous for Theyyam? Which is the most powerful Theyyam? Can girls perform Theyyam?
+- **Season:** Which time not to visit Kerala? Best time to see Theyyam (and "in Malayalam").
+
+## Related searches (bottom of the page)
+Theyyam photos / dress / drawing / PDF / face / wikipedia / in Karnataka; Theyyam festival 2026 date and time; Theyyam calendar 2026 Kannur; Today Theyyam in Kannur timings; Theyyam near me today / tomorrow / near Bengaluru / near HSR Layout; Theyyam in October; Kandakarnan Theyyam dates 2026; Theyyam tour from Bangalore price; Kannur theyyam package from Bangalore / Kolkata; Theyyam program booking; Theyyam booking online; Is Theyyam safe for tourists reddit.
+
+## What ranks (the competition)
+- Dates: calendar sites ("Theyyam Calendar 2026-27: When to Watch in Kannur", "Today Theyyam Near Me"). We cannot compete here and should not.
+- Packages: price-led pages ("Theyyam Tour Package from Bangalore | From ₹6499", weekend Kannur staycation packages, "Every weekend" departures, Kannur-Thalassery culture trip) and a few operator pages. Our model is inquiry-only with no public prices, so we will not win on price; we win on trust and cultural depth.
+- Visitor guides: "THEYYAM - All You SHOULD Know Before Going 2026", "The Complete Guide To Theyyam In Kerala", "Attending a Theyyam: Visitor Guide" (Theyyakkalam), Reddit r/Kerala threads. These rank for the plain questions above; this is the cluster we can realistically enter.
+
+## Page ideas that match what people ask (ritual wording, no dates or prices)
+1. **"Is Theyyam safe for tourists? What to know before you go"**: safety, fire and weapon rituals, children, women, what to wear, how long it lasts. Answers 6 PAA questions at once.
+2. **"Can foreigners and tourists watch Theyyam? Is it free?"**: yes, as guests; how to attend respectfully; why a local guide helps.
+3. **"Where to see Theyyam in Kerala and Karnataka"** (by region only: Kannur, Kasaragod, Thalassery, Wayanad, plus coastal Karnataka's Bhoota Kola), no venues or dates.
+4. **"Theyyam tour from Bangalore (also Chennai, Hyderabad, Mumbai)"**: travel time, base towns, what a guided trip includes, enquiry. Add "how much does a Theyyam tour cost" as an honest section: price depends on nights, stay and group size; quote on request.
+5. **"What to wear to a Theyyam"** (men and women) and **"How long does a Theyyam last?"**: short, practical pages or sections of the safety page.
+6. **"Theyyam is not a show"**: the existing dance page covers "show/dance"; add "Is there a Theyyam show in Kannur?" to its FAQ.
+7. **Season page** answering "best time", "which month", "which time not to visit".
+
+## Caveat
+These are what Google shows to one signed-in desktop user in India today. Volumes are not available; check Search Console impressions to confirm.
