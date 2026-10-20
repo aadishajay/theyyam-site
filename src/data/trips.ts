@@ -25,14 +25,14 @@ export const trips: Trip[] = [
     id: 'one-night', name: 'A Night at the Kavu', length: '1 night', duration: 'P2D', base: 'Base: Kannur', level: 'First encounter', bestFor: 'You are short on time or want to try one ritual night first.',
     blurb: 'Your first Theyyam in a single night. An evening at a village shrine, the ritual through the night and a slow morning after, with an optional guide who explains each step.',
     bullets: ['1 ritual night, local guide optional', 'A short, easy way in for first-timers', 'Stay and private transfers'],
-    img: 'blog/theyyam-etiquette.jpg', alt: 'A village shrine at night with a flagstaff of palm leaves and marigold garlands', width: 1200, height: 675,
+    img: 'lgfc-headdress-shrine.jpg', alt: 'A Theyyam in a tall red headdress of flowers and discs at a village shrine at night', width: 1300, height: 1036,
     itinerary: 'Kannur, North Malabar, Kerala',
   },
   {
     id: 'two-nights', name: 'Two Nights in Kolathunadu', length: '2 nights', duration: 'P3D', base: 'Base: Kannur', level: 'Beginners', bestFor: 'It is your first visit and you want to see the ritual and the region without rushing.',
     blurb: 'Time to see more. The ritual night, a slow cultural day of weaving, food and coast, and time to rest between late finishes. Kolathunadu is the old name of the Kannur region.',
     bullets: ['1 to 2 ritual nights, depending on the season', '1 day of weaving, food and coast', 'Boutique stay, private transfers'],
-    img: 'blog/what-is-theyyam.jpg', alt: 'Close portrait of a Theyyam with a yellow painted face, silver crown and flower garlands', width: 1200, height: 675,
+    img: 'mosaic/m5.jpg', alt: 'Close portrait of a Theyyam with a red painted face, white moustache and silver crown', width: 1200, height: 800,
     itinerary: 'Kannur, North Malabar, Kerala',
   },
   {

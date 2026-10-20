@@ -45,5 +45,6 @@ const homeLabel = lang === 'en' ? 'index.html' : '';
     .hd.has-lang .lang { order: 1; flex: 0 0 100%; }
   }
   @media (min-width: 768px) { .hd.has-lang .nv { margin-left: auto; } }
-  @media (min-width: 1024px) { .hd.has-lang .lang { margin-left: 24px; } }
+  /* switcher sits between the logo and the menu so the menu keeps its place on every page */
+  @media (min-width: 1024px) { .hd.has-lang .lang { order: 1; margin-left: 24px; } .hd.has-lang .nv { order: 2; } }
 </style>
