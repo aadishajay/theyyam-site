@@ -13,7 +13,7 @@ import { breadcrumb, faqNode } from '../../lib/schema';
 import '../../styles/theyyam.css';
 
 export async function getStaticPaths() {
-  const all = (await getCollection('theyyams')).sort((a, b) => a.data.order - b.data.order);
+  const all = (await getCollection('theyyams')).sort((a, b) => Number(b.data.photos.length > 0) - Number(a.data.photos.length > 0) || a.data.order - b.data.order);
   return all.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry, all } }));
 }
 const { entry, all } = Astro.props;

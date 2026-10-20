@@ -10,7 +10,7 @@ import { u, abs } from '../../lib/site';
 import { breadcrumb } from '../../lib/schema';
 import '../../styles/theyyam.css';
 
-const all = (await getCollection('theyyams')).sort((a, b) => a.data.order - b.data.order);
+const all = (await getCollection('theyyams')).sort((a, b) => Number(b.data.photos.length > 0) - Number(a.data.photos.length > 0) || a.data.order - b.data.order);
 const desc = 'Browse the Theyyams of North Malabar: gods, goddesses, heroes and shared traditions. Search by name, story or meaning, with images and history for each.';
 const ld = [
   breadcrumb([['Home', ''], ['Theyyams', 'theyyams/']]),
