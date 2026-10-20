@@ -6,7 +6,7 @@ description: "What a Kaliyattam and a Perumkaliyattam are, the Kaliyattam festiv
 category: "Festivals"
 readTime: "5 min read"
 author: "Sankeerth"
-date: "2026-10-19"
+date: "2026-10-21"
 toc: true
 hero:
   src: "blog/kaliyattam-2027.jpg"
@@ -41,7 +41,7 @@ faq:
   - q: "What is a Perumkaliyattam?"
     a: "A much larger festival, held at long intervals, in which many Theyyams are held. Sources differ on the interval. Kerala Tourism says twelve years or more."
   - q: "Is there a Perumkaliyattam in 2027?"
-    a: "We have not come across one in our 2027 research so far. If we find one, we will add it to this page."
+    a: "One is listed: the Athiyadam Sree Muchilott Bhagavathi Kshetram at Cheruthazham, Kannur district, from 30 January to 2 February 2027. We have it from a single travel-site calendar, so treat it as unconfirmed until the shrine announces its dates."
   - q: "Are these dates certain?"
     a: "No. Festival dates are set locally by each shrine and can change. Treat the list as a guide and confirm with the shrine before you travel."
   - q: "Do you take guests to Kaliyattams?"
@@ -58,7 +58,7 @@ You will also hear the word used for Theyyam itself. In most places it means the
 
 A **Perumkaliyattam** ("great Kaliyattam") is a very large festival, held at long intervals, in which many Theyyams are held over several days. Sources give different intervals; Kerala Tourism says twelve years or more. Because they come so rarely, they draw enormous gatherings.
 
-We have not come across a Perumkaliyattam in our 2027 research so far.
+One has come up for 2027: the Perumkaliyattam at Athiyadam Sree Muchilott Bhagavathi Kshetram, Cheruthazham, listed below. It appears in only one calendar so far, so please confirm it with the shrine.
 
 ## Kaliyattams we know of in 2027
 
@@ -71,6 +71,15 @@ These are the Kaliyattam festivals that have come up in our research for 2027. T
 - **Anchattuvalam Veerarkavu, Theru, Nileshwar**
   - **Where:** Anchattuvalam Veerarkavu, Theru, Nileshwar, Kasaragod district. [Open the location in Google Maps](https://www.google.com/maps/search/?api=1&query=12.25070,75.12880).
   - **When:** consecration ceremonies from 15 to 18 February 2027, with the Kaliyattam to follow in February 2027. It is reported to be the first in two years. The dates of the Kaliyattam itself are not confirmed.
+
+- **Kalakattillam Kaliyattam**
+  - **Where:** Kalakattillam, Perinthatta, Payyannur, Kannur district. [Open the location in Google Maps](https://www.google.com/maps/search/?api=1&query=12.16890,75.29630).
+  - **When:** 10 to 12 January 2027.
+  - **Note:** from a travel-site calendar built from the Malayalam almanac, not from the shrine. Dates can be a day or two out, and the map pin is the area only.
+- **Athiyadam Sree Muchilott Bhagavathi Kshetram (Perumkaliyattam)**
+  - **Where:** Athiyadam, Cheruthazham, Kannur district. [Open the location in Google Maps](https://www.google.com/maps/search/?api=1&query=12.07155,75.26025).
+  - **When:** listed as 30 January to 2 February 2027, with the first and last days differing between listings.
+  - **Note:** the only Perumkaliyattam we have found for 2027, from the same travel-site calendar, so treat the dates as unconfirmed. The map pin is the area only.
 
 Many families and shrines also hold single-day Theyyams across the season. We have left those out, because a single day is not a festival.
 
@@ -94,5 +103,5 @@ Kaliyattams are the busiest nights of the Theyyam year. With such crowds, it is 
 ::faq
 
 :::sources
-The 2027 list comes from our own research of published festival notices and captions, last updated 19 October 2026. Dates and details can change, and this article is for general understanding, not a definitive account.
+The 2027 list comes from our own research of published festival notices, captions and a travel-site calendar built from the Malayalam almanac (the district tourism office has not yet issued its official list), last updated 21 October 2026. Dates and details can change, and this article is for general understanding, not a definitive account.
 :::
