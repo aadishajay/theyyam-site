@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { u, abs } from '../lib/site';
+import { breadcrumb } from '../lib/schema';
+const ld = [breadcrumb([['Home', ''], ['Photo licence', 'photo-licence.html']])];
+---
+<Base title="Photo Licence and Use | TheyyamTrips" description="How to use or license photographs from TheyyamTrips by LetsGoForACamp, and how photo credits work on our Theyyam pages." path="photo-licence.html" ld={ld}>
+  <Header current="" />
+  <main id="main">
+    <div class="w" style="padding-top:40px;padding-bottom:72px;max-width:760px">
+      <h1>Photo licence and use</h1>
+      <p style="margin-top:14px;font-size:18px">Photographs from LetsGoForACamp trips on this site are © LetsGoForACamp, all rights reserved. They may not be copied, republished or used commercially without written permission.</p>
+      <h2 style="margin-top:28px;font-size:1.25rem">Licensing a photograph</h2>
+      <p style="margin-top:8px">To license an image for editorial or commercial use, email us with the image, where it will appear and for how long. We reply within two working days. Many Theyyams are sacred rituals, so we may decline uses that do not treat them with respect.</p>
+      <p style="margin-top:12px"><a class="btn red" href={u('contact.html')}>Contact us to license a photo</a></p>
+      <h2 style="margin-top:28px;font-size:1.25rem">Photos on Theyyam pages</h2>
+      <p style="margin-top:8px">Some photographs on our Theyyam pages are by other photographers and are shared under Creative Commons licences. Each is credited beside the photo with its author and licence, and those terms apply to that image, not the rule above.</p>
+    </div>
+  </main>
+  <Footer />
+</Base>
