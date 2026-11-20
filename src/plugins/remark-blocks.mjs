@@ -4,6 +4,7 @@
 //   :::caption ... :::   :::aside ... :::   :::sources ... :::
 //   ::cta{title="" text="" label="" href="enquire.html" spaced}   call-to-action box
 //   ::figure{src="" alt="" width=1000 height=563}                 wide image (src is under /assets/)
+//   :::venue{label="" img="" alt="" width= height=} ... :::   festival card: dates label, a real heading as the first child, text, optional poster
 //   ::faq                                 "Quick answers" accordion from the front matter `faq`
 //   ::gallery                             Theyyam photo gallery + credits, from front matter `photos` (photos after the first)
 //   ::gloss                               koladhari hint (only when front matter `koladhari: true`)
@@ -40,6 +41,9 @@ export default function remarkBlocks() {
       const a = node.attributes ?? {};
       let out;
       switch (node.name) {
+        case 'venue':
+          out = [html('<article class="venue">' + (a.label ? `<p class="k venue-k">${esc(a.label)}</p>` : '')), ...node.children, ...(a.img ? [html(`<img src="${u('assets/' + a.img)}" alt="${esc(a.alt ?? '')}" width="${a.width}" height="${a.height}" class="venue-img" loading="lazy" />`)] : []), html('</article>')];
+          break;
         case 'quote': out = [html('<div class="q">'), ...node.children, html('</div>')]; break;
         case 'caption': out = [html('<div class="cap">'), ...node.children, html('</div>')]; break;
         case 'aside': out = [html('<div class="aside">'), ...node.children, html('</div>')]; break;

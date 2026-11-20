@@ -32,3 +32,12 @@ summary h3{font:inherit;margin:0;letter-spacing:0;display:inline}
 .art .cap p{font-size:14px;opacity:.7}
 .art .aside p{font-size:14px;margin-top:28px}
 .art .srcs p{font-size:13px;opacity:.8;margin-top:28px}
+
+/* festival cards (:::venue) */
+.art .venue{background:#FFF4D6;border-radius:28px;border-top:6px solid #D7261E;padding:28px 24px 24px;margin:56px 0}
+.art .venue-k{margin:0 0 6px}
+.art .venue h2{font-size:clamp(1.7rem,7vw,2.5rem);color:#4A0E12;margin:0 0 16px}
+.art .venue p:last-of-type{margin-bottom:0}
+.art .venue a{color:#D7261E;font-weight:600}
+.art img.venue-img{display:block;width:auto;max-width:100%;max-height:520px;height:auto;margin:24px auto 0;border-radius:18px;box-shadow:0 10px 30px rgba(74,14,18,.25)}
+@media(min-width:768px){.art .venue{padding:36px 36px 32px}}
