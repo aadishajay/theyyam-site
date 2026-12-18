@@ -1,0 +1,45 @@
+.gt-list{display:grid;gap:24px;margin-top:8px}
+.gt-card{display:flex;flex-direction:column;border:2px solid #1a0a08;border-radius:28px;overflow:hidden;background:#fff;color:#1a0a08;text-decoration:none}
+.gt-card[hidden],[data-gt] [hidden]{display:none!important}
+.gt-card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#4A0E12}
+.gt-card .b{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.gt-card h2{font-size:1.35rem;line-height:1.25;margin:0}
+.gt-meta{display:flex;flex-wrap:wrap;gap:8px}
+.gt-pill{display:inline-block;background:#FFB400;color:#1a0a08;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+.gt-pill.red{background:#D7261E;color:#fff}.gt-pill.line{background:#fff;border:1.5px solid #1a0a08}
+.gt-price{font-size:1.4rem;font-weight:800;margin-top:auto}.gt-price small{font-size:14px;font-weight:500;opacity:.75}
+.gt-note{font-size:14px;opacity:.8;margin:0}
+.gt-empty{border:2px dashed #1a0a08;border-radius:24px;padding:28px;background:#fff;margin-top:8px}
+.gt-hero{display:grid;gap:28px;align-items:start}
+.gt-hero img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:28px;border:2px solid #fff;background:#4A0E12}
+.gt-facts{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin:22px 0 0;padding:0;list-style:none}
+.gt-facts li{background:rgba(255,255,255,.1);border-radius:18px;padding:14px 16px}
+.gt-facts span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.gt-facts b{display:block;margin-top:4px;font-size:1.1rem}
+.gt-layout{display:grid;gap:36px}
+.gt-box{border:2px solid #1a0a08;border-radius:28px;background:#fff;padding:24px;color:#1a0a08}
+.gt-box .gt-price{margin:0 0 4px}.gt-box label{font-weight:700;margin-right:10px}
+.gt-box select{min-height:48px;border:2px solid #1a0a08;border-radius:14px;padding:0 14px;font:inherit;background:#fff}
+.gt-box .btn{width:100%;margin-top:16px;cursor:pointer;font:inherit;font-weight:700}
+.gt-box .btn[disabled]{opacity:.5;cursor:not-allowed}
+.gt-msg{margin:12px 0 0;font-size:14px}.gt-msg.bad{color:#D7261E;font-weight:600}
+.gt-closed{border:2px solid #D7261E;border-radius:28px;background:#fff;padding:24px}
+.gt-prose h3,.gt-prose h4,.gt-prose h5{margin:22px 0 8px}
+.gt-prose ul,.gt-prose ol{padding-left:22px;margin:10px 0}.gt-prose li{margin:6px 0}
+.gt-prose p{margin:10px 0}.gt-prose a{color:#D7261E;font-weight:600}
+.gt-scroll{overflow-x:auto;margin:14px 0}.gt-prose table{border-collapse:collapse;min-width:320px}
+.gt-prose td,.gt-prose th{border:1.5px solid #1a0a08;padding:8px 12px;vertical-align:top;text-align:left}
+.gt-sec{margin-top:40px}.gt-sec:first-child{margin-top:0}
+@media(min-width:768px){.gt-list{grid-template-columns:repeat(2,1fr)}}@media(min-width:1024px){.gt-list{grid-template-columns:repeat(3,1fr)}.gt-hero{grid-template-columns:1.2fr 1fr}.gt-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr)}.gt-aside{position:sticky;top:96px;align-self:start}}
+
+/* Mobile/tablet: floating book bar, shown by JS while the booking box is off screen */
+.gt-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid #1a0a08;box-shadow:0 -6px 20px rgba(0,0,0,.12);color:#1a0a08}
+.gt-bar[hidden]{display:none}
+.gt-bar-info{display:flex;flex-direction:column;line-height:1.15}.gt-bar-info b{font-size:18px}.gt-bar-info span{font-size:12px;opacity:.7}
+.gt-bar-qty{display:flex;flex-direction:column;font-size:12px;font-weight:700;gap:2px}
+.gt-bar-qty select{min-height:44px;border:2px solid #1a0a08;border-radius:12px;padding:0 10px;font:inherit;background:#fff}
+.gt-bar .btn{margin:0;min-height:48px;padding:0 20px;cursor:pointer;font:inherit;font-weight:700}
+.gt-bar .btn[disabled]{opacity:.5;cursor:not-allowed}
+.gt-bar-msg{grid-column:1/-1;margin:0}.gt-bar-msg:empty{display:none}
+@media(max-width:1023px){[data-gt-trip]{padding-bottom:84px}}
+@media(min-width:1024px){.gt-bar{display:none!important}}

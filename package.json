@@ -16,6 +16,7 @@
     "marked": "^18.1.1",
     "mdast-util-to-string": "^4.0.0",
     "remark-directive": "^4.0.0",
+    "sanitize-html": "^2.17.0",
     "unist-util-visit": "^5.1.0"
   }
 }

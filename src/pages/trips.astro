@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import TrustStrip from '../components/TrustStrip.astro';
 import TwoWays from '../components/TwoWays.astro';
+import WhoWeAre from '../components/WhoWeAre.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { trips } from '../data/trips';
 import { getEntry } from 'astro:content';
@@ -52,8 +53,8 @@ const faqs = [
 ld.push({ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 ---
 <Base
-  title="Theyyam Tour Packages in North Kerala | TheyyamTrips"
-  description="Guided Theyyam tour packages in North Malabar: 1 night, 2 night and 3+ day journeys with stay and transfers, and a local guide if you want one. Group or private. Enquire for a quote."
+  title="Theyyam Tour Packages: 1, 2 and 3+ Night Trips in Kerala | TheyyamTrips"
+  description="Book a guided Theyyam trip in Kerala: 1 night, 2 night and 3+ day Theyyam tour packages from Kannur, with stay, transfers and a local guide if you want one. Group or private. Enquire for a quote."
   path="trips.html"
   ld={ld}
 >
@@ -61,7 +62,7 @@ ld.push({ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Ques
   <main id="main">
     <section style="background:#4A0E12;color:#fff"><div class="w" style="padding-top:36px;padding-bottom:48px">
       <Breadcrumb items={[['Home', 'index.html'], ['Guided trips']]} light />
-      <h1>Guided Theyyam trips in Kerala</h1>
+      <h1>Guided Theyyam tours and trips in Kerala</h1>
       <p style="font-size:18px;margin-top:20px;max-width:640px;opacity:.92">Three ways to experience Theyyam in North Malabar, each with an optional local guide. Season runs late October to May. Rituals are confirmed with you closer to travel.</p>
       <div class="cta-row"><a class="btn" href={u('enquire.html')}>Get a quote</a><a class="btn ghost" href={waLink()} target="_blank" rel="noopener">Ask on WhatsApp</a></div>
       <p class="reassure">No payment now · We reply within two working days · Guide optional</p>
@@ -86,6 +87,7 @@ ld.push({ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Ques
       ))}
     </div></section>
 
+    <WhoWeAre />
     <TrustStrip line="Run by natives of North Malabar · Hosted like family" />
     <TwoWays />
 

@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import HeroCarousel from '../components/HeroCarousel.astro';
 import TrustStrip from '../components/TrustStrip.astro';
 import TwoWays from '../components/TwoWays.astro';
+import WhoWeAre from '../components/WhoWeAre.astro';
 import CtaBand from '../components/CtaBand.astro';
 import TestimonialCarousel from '../components/TestimonialCarousel.astro';
 import { whyIcons } from './icons';
@@ -59,6 +60,7 @@ const mosaic: { img: string; alt: K; w: number; h: number; span?: boolean }[] = 
 <div class="strip" aria-hidden="true"><span>{t.marquee}</span></div>
 
 <TrustStrip ariaLabel={t.trustLabel} stats={[['8+', t.stat1], ['500+', t.stat2], ['24x7', t.stat3]]} closing={t.closing} poweredBy={t.poweredBy} />
+{lang === 'en' && <WhoWeAre />}
 <section class="sec" aria-label={t.sealLabel} style="padding:48px 0 16px"><div class="w">
 <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:center">
 <div style="flex:0 0 auto;margin:0 auto"><svg viewBox="0 0 200 200" width="150" height="150" role="img" aria-label={t.sealLabel} style="flex:none"><defs><path id="seal-c" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="97" fill="#4A0E12" stroke="#FFB400" stroke-width="4"/><circle cx="100" cy="100" r="62" fill="none" stroke="#FFB400" stroke-width="1.5"/><text font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#FFB400"><textPath href="#seal-c">ROOTED IN NORTH MALABAR · KANNUR · KASARAGOD · </textPath></text><text x="100" y="112" text-anchor="middle" font-size="28" font-weight="700" fill="#fff" lang="ml">മലബാർ</text></svg></div>

@@ -3,8 +3,8 @@ import type { Lang } from '../lib/site';
 // <head> copy and structured-data strings for the landing page of each language.
 export const landingMeta: Record<Lang, { title: string; description: string; ogAlt: string; orgDescription: string; crumb: string; credit: string }> = {
   en: {
-    title: 'Guided Theyyam Tours in North Malabar, Kerala | TheyyamTrips',
-    description: 'Small-group and custom Theyyam tours in Kannur and Kasaragod. Stays and transfers, with a local guide if you want one. Enquire for a quote.',
+    title: 'Theyyam Tours & Trips in Kerala, Guided from Kannur | TheyyamTrips',
+    description: 'Guided Theyyam tours and trips in North Malabar, Kerala, from Kannur. Small-group or private, with stays, transfers and a local guide if you want one. Enquire for a quote.',
     ogAlt: 'A Theyyam in a large red and silver headdress at a shrine in Kannur, Kerala',
     orgDescription: 'Guided Theyyam tours and cultural journeys in North Malabar, Kerala: small-group and private trips in Kannur, Kasaragod, Thalassery, Payyannur, Thaliparamba and Kanhangad.',
     crumb: 'Home', credit: 'Photograph: LetsGoForACamp',

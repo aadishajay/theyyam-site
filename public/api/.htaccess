@@ -1,0 +1,4 @@
+# _lib.php is include-only; the config lives outside the web root (../../private/config.php)
+<Files "_lib.php">
+  Require all denied
+</Files>

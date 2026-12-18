@@ -6,7 +6,7 @@ import LangSwitcher from './LangSwitcher.astro';
 interface Props {
   lang?: Lang;
   /** which nav item is the current page */
-  current?: 'trips' | 'theyyams' | 'journal' | 'enquire' | '';
+  current?: 'trips' | 'group-trips' | 'theyyams' | 'journal' | 'enquire' | '';
   /** show the EN/DE/FR/ES switcher (landing pages only) */
   switcher?: boolean;
 }
@@ -22,6 +22,7 @@ const homeLabel = lang === 'en' ? 'index.html' : '';
   <a class="lg" href={home} aria-label="TheyyamTrips home"><Logo height={46} /></a>
   <nav class="nv" aria-label={t.main}>
     <a href={u('trips.html')} {...cur('trips')}>{t.trips}</a>
+    <a href={u('group-trips.html')} {...cur('group-trips')}>{t.groupTrips}</a>
     <a href={u('theyyams/')} {...cur('theyyams')}>{t.theyyams}</a>
     <a href={u('journal.html')} {...cur('journal')}>{t.journal}</a>
     <a href={faq}>{t.faq}</a>
@@ -30,6 +31,7 @@ const homeLabel = lang === 'en' ? 'index.html' : '';
   {switcher && <LangSwitcher current={lang} />}
   <details class="mm"><summary>{t.menu}</summary><div>
     <a href={u('trips.html')}>{t.trips}</a>
+    <a href={u('group-trips.html')}>{t.groupTrips}</a>
     <a href={u('theyyams/')}>{t.theyyams}</a>
     <a href={u('journal.html')}>{t.journal}</a>
     <a href={faq}>{t.faq}</a>

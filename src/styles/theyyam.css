@@ -63,3 +63,7 @@ summary h3{font:inherit;margin:0;letter-spacing:0;display:inline}
 @media(min-width:768px){.hero{grid-template-columns:5fr 6fr;align-items:start;gap:48px;padding-top:48px}.gal{grid-template-columns:repeat(2,1fr)}.cardg{grid-template-columns:repeat(4,1fr);gap:24px}}
 /* visitor note produced by the :::note Markdown block */
 .note p{margin:8px 0 0}
+
+.fbvid{margin:28px auto;text-align:center;max-width:267px}
+.fbvid iframe{max-width:100%;border-radius:16px;background:#000}
+.fbvid figcaption{font-size:.85rem;margin-top:8px;opacity:.8}

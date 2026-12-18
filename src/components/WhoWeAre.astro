@@ -1,0 +1,16 @@
+---
+import { trips } from '../data/trips';
+import { u } from '../lib/site';
+---
+<section class="sec" aria-labelledby="who-we-are" style="padding:40px 0 8px"><div class="w" style="max-width:860px">
+  <h2 id="who-we-are" style="margin-top:0">Who we are and what we offer</h2>
+  <p>TheyyamTrips (also written Theyyam Trips) is the guided Theyyam tour brand of LetsGoForACamp, based in Kannur, Kerala. We plan small-group and private trips for visitors who want to see a Theyyam ritual in North Malabar and understand what they are seeing. We have been organising Theyyam tours for more than eight years.</p>
+  <ul style="padding-left:20px;margin:0 0 20px">
+    <li><b>Where:</b> Kannur, Kanhangad and Thalassery, in the Kolathunadu region of North Malabar.</li>
+    <li><b>Trips:</b> {trips.map((t, i) => <><a href={u(`trips.html#${t.id}`)}>{t.name}</a> ({t.length}){i < trips.length - 1 ? ', ' : '.'}</>)}</li>
+    <li><b>Included:</b> stays and breakfast, private road transfers, ritual access arranged by us, and a local Theyyam guide if you want one.</li>
+    <li><b>How booking works:</b> send us your tentative dates and group size, and we reply within two working days with a trip suggestion and a quote. Rituals are confirmed with you before you pay in full.</li>
+    <li><b>Season:</b> late October to May.</li>
+  </ul>
+  <p>Not sure where to start? <a href={u('enquire.html')}>Ask us about your dates</a>, or read <a href={u('what-is-theyyam.html')}>what Theyyam is</a> and <a href={u('theyyam-etiquette.html')}>how to visit with respect</a>.</p>
+</div></section>

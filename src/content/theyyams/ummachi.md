@@ -48,6 +48,11 @@ The legend says that a Muslim woman came to a palace to pound rice. To check tha
 
 Ummachi wears a headscarf that covers part of the face, which sets her apart from almost every other Theyyam. The koladhari sometimes sits on a chair during the ritual. In place of the usual invocation song, the singers use Mappila folk songs in the melodies called ishal, and the ritual includes pounding rice and storytelling. Devotees can offer a cloth, which is then used as the headscarf.
 
+<figure class="fbvid">
+<iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1067463446266435%2F&amp;show_text=false&amp;width=267" title="Ummachi Theyyam, video by Tripper vlogz" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" loading="lazy" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+<figcaption>Video courtesy: <a href="https://www.facebook.com/reel/1067463446266435/" rel="noopener" target="_blank">Tripper vlogz on Facebook</a>.</figcaption>
+</figure>
+
 ::gloss
 
 ## In the tradition

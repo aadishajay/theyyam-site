@@ -3,7 +3,7 @@ import remarkDirective from 'remark-directive';
 import remarkBlocks from './src/plugins/remark-blocks.mjs';
 import { site, base } from './src/lib/env.mjs';
 import { fileURLToPath } from 'node:url';
-import { existsSync, mkdirSync, renameSync } from 'node:fs';
+import { existsSync, mkdirSync, renameSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 // build.format 'file' writes /theyyams as theyyams.html; the live URLs (/theyyams/, /de/ ...) need <dir>/index.html.
@@ -17,6 +17,14 @@ const dirIndex = (dirs) => ({
         if (!existsSync(f)) continue;
         mkdirSync(join(out, d), { recursive: true });
         renameSync(f, join(out, d, 'index.html'));
+      }
+      // group trips: /trip/<slug>/ (file format writes trip/<slug>.html)
+      const trip = join(out, 'trip');
+      if (existsSync(trip)) for (const f of readdirSync(trip)) {
+        if (!f.endsWith('.html')) continue;
+        const slug = f.slice(0, -5);
+        mkdirSync(join(trip, slug), { recursive: true });
+        renameSync(join(trip, f), join(trip, slug, 'index.html'));
       }
     },
   },

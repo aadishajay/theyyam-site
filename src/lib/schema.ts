@@ -16,7 +16,7 @@ export const orgNode = (description?: string, extra: Record<string, unknown> = {
   '@id': abs('') + '#org',
   name: 'TheyyamTrips',
   legalName: 'LetsGoForACamp Travel and Innovation LLP',
-  alternateName: 'letsgoforacamp',
+  alternateName: ['Theyyam Trips', 'letsgoforacamp'],
   logo: abs('assets/logo-square-512.png'),
   url: abs(''),
   description:

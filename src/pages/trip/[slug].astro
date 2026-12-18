@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { groupTrips, fmtRange, inr } from '../../lib/woo';
+import { u, abs } from '../../lib/site';
+import { waLink } from '../../lib/whatsapp';
+import { breadcrumb } from '../../lib/schema';
+import '../../styles/trips.css';
+import '../../styles/grouptrips.css';
+
+export async function getStaticPaths() {
+  return (await groupTrips()).map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const path = `trip/${t.slug}/`;
+const coverSrc = t.cover ? (/^https?:/.test(t.cover) ? t.cover : u(t.cover)) : '';
+const cover = t.cover ? (/^https?:/.test(t.cover) ? t.cover : abs(t.cover)) : '';
+const days = Math.round((Date.parse(t.end) - Date.parse(t.start)) / 86400000) + 1;
+const desc = `${t.title}: ${fmtRange(t.start, t.end)}${t.location ? ` in ${t.location}` : ''}, ${inr(t.fee)} per person. Group trip with TheyyamTrips. Check seats and book online.`;
+const sections: [string, string, string][] = [
+  ['About this trip', 'about', t.overview], ['Itinerary', 'itinerary', t.itinerary], ['What is included', 'included', t.inclusions],
+  ['What is not included', 'excluded', t.exclusions], ['Payment plan and policies', 'policies', (t.policyHtml ?? '') + t.other],
+].filter((s) => s[2]) as [string, string, string][];
+const plan = t.depositPct && t.depositAmount ? `${t.depositPct}% (${inr(t.depositAmount)}) per person to book${t.instalments ? `, the balance in ${t.instalments} instalment${t.instalments === 1 ? '' : 's'} before the due date` : ''}` : null;
+const ld = [
+  breadcrumb([['Home', ''], ['Group trips', 'group-trips.html'], [t.title, path]]),
+  {
+    // Product (price, availability, offer) and TouristTrip in one node: Google reads the Product, the trip type says what it is
+    '@type': ['Product', 'TouristTrip'], '@id': abs(path) + '#trip', name: t.title, description: desc, url: abs(path),
+    image: cover ? [cover] : undefined, sku: t.sku || undefined, mpn: t.sku || undefined, category: 'Guided group trip',
+    brand: { '@type': 'Brand', name: 'TheyyamTrips' }, provider: { '@id': abs('') + '#org' },
+    touristType: ['Culture', 'Heritage'],
+    ...(days ? { duration: `P${days}D` } : {}),
+    offers: {
+      '@type': 'Offer', url: abs(path), priceCurrency: 'INR', price: String(t.fee),
+      priceValidUntil: t.expiresAt.slice(0, 10), // the booking cut-off, an IST calendar date
+      availability: t.seatsLeft === 0 ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
+      ...(t.seatsLeft !== null ? { inventoryLevel: { '@type': 'QuantitativeValue', value: t.seatsLeft } } : {}),
+      seller: { '@id': abs('') + '#org' },
+    },
+  },
+];
+---
+<Base wrap={false} title={`${t.title} | Group Trip | TheyyamTrips`} description={desc} path={path} ld={ld} ogType="article" twitter ogImage={/^https?:/.test(t.cover) || !t.cover ? 'assets/lgfc-og.jpg' : t.cover} ogImageMeta={/^https?:/.test(t.cover) || !t.cover ? undefined : { width: t.coverW, height: t.coverH, alt: t.title }}>
+  <Header current="group-trips" />
+  <main id="main" data-gt data-api={u('api/')}>
+    <div data-gt-trip data-id={t.id} data-expires={t.expiresAt}>
+      <section style="background:#4A0E12;color:#fff"><div class="w" style="padding-top:36px;padding-bottom:44px">
+        <Breadcrumb items={[['Home', 'index.html'], ['Group trips', 'group-trips.html'], [t.title]]} light />
+        <div class="gt-hero">
+          <div>
+            <h1>{t.title}</h1>
+            <ul class="gt-facts">
+              <li><span>Dates</span><b>{fmtRange(t.start, t.end)}</b></li>
+              {t.location && <li><span>Where</span><b>{t.location}</b></li>}
+              <li><span>Price</span><b>{inr(t.fee)} per person</b></li>
+              <li><span>Seats</span><b data-gt-seats hidden={t.seatsLeft === null}>{t.seatsLeft === 0 ? 'Sold out' : `${t.seatsLeft} seat${t.seatsLeft === 1 ? '' : 's'} left`}</b></li>
+            </ul>
+          </div>
+          {t.cover && <img src={coverSrc} alt={t.title} width={t.coverW} height={t.coverH} loading="eager" />}
+        </div>
+      </div><div class="kal"></div></section>
+
+      <section style="padding:40px 0 72px"><div class="w">
+        <div class="gt-closed" data-gt-closed hidden>
+          <h2 style="margin:0 0 8px">Booking for this trip has closed</h2>
+          <p>This trip is no longer open. See the trips that are open now, or ask us about the next date.</p>
+          <div class="cta-row"><a class="btn red" href={u('group-trips.html')}>See open group trips</a><a class="btn out" href={waLink(`Hi TheyyamTrips, I would like to know about the next date for ${t.title}.`)} rel="noopener">WhatsApp us</a></div>
+        </div>
+        <div class="gt-layout">
+          <div class="gt-prose">
+            {sections.map(([h, id, html]) => <section class="gt-sec" id={id}><h2>{h}</h2><Fragment set:html={html} /></section>)}
+          </div>
+          <aside class="gt-aside">
+            <div class="gt-box" data-gt-box id="book">
+              <div class="gt-price">{inr(t.fee)} <small>per person</small></div>
+              {plan && <p class="gt-note" style="margin:0 0 14px">{plan}.</p>}
+              <label for="gt-qty">Seats</label>
+              <select id="gt-qty" data-gt-qty>{Array.from({ length: Math.max(1, Math.min(5, t.seatsLeft ?? 5)) }, (_, i) => <option value={i + 1}>{i + 1}</option>)}</select>
+              <button type="button" class="btn red" data-gt-book disabled={t.seatsLeft === 0}>Book now</button>
+              <p class="gt-msg" data-gt-msg aria-live="polite"></p>
+              <p class="gt-note">You will be taken to letsgoforacamp.com to complete your booking securely.</p>
+              <p class="gt-note" style="margin-top:10px">Questions first? <a href={waLink(`Hi TheyyamTrips, I have a question about ${t.title}.`)} rel="noopener">WhatsApp us</a>.</p>
+            </div>
+          </aside>
+        </div>
+      </div></section>
+    </div>
+  </main>
+    <div class="gt-bar" data-gt-bar hidden>
+      <div class="gt-bar-info"><b>{inr(t.fee)}</b><span>per person</span></div>
+      <label class="gt-bar-qty"><span>Seats</span><select aria-label="Seats" data-gt-qty>{Array.from({ length: Math.max(1, Math.min(5, t.seatsLeft ?? 5)) }, (_, i) => <option value={i + 1}>{i + 1}</option>)}</select></label>
+      <button type="button" class="btn red" data-gt-book disabled={t.seatsLeft === 0}>Book now</button>
+      <p class="gt-msg gt-bar-msg" data-gt-msg aria-live="polite"></p>
+    </div>
+  <Footer />
+  <script src={u('assets/js/group-trips.js') + '?v=' + Date.now().toString(36)} defer></script>
+</Base>

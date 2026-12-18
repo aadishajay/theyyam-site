@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { groupTrips, fmtRange, inr } from '../lib/woo';
+import { u, abs } from '../lib/site';
+import { waLink } from '../lib/whatsapp';
+import { breadcrumb } from '../lib/schema';
+import '../styles/trips.css';
+import '../styles/grouptrips.css';
+
+const trips = await groupTrips();
+const desc = 'Scheduled small-group Theyyam trips in North Malabar with fixed dates and a price per person. See what is open, then book your seats online.';
+const ld = [
+  breadcrumb([['Home', ''], ['Group trips', 'group-trips.html']]),
+  { '@type': 'CollectionPage', name: 'Group Theyyam trips', description: desc, url: abs('group-trips.html') },
+  { '@type': 'ItemList', name: 'Open group trips', itemListElement: trips.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`trip/${t.slug}/`), name: t.title })) },
+];
+---
+<Base wrap={false} title="Group Theyyam Trips in North Malabar: Dates and Booking | TheyyamTrips" description={desc} path="group-trips.html" ld={ld}>
+  <Header current="group-trips" />
+  <main id="main" data-gt data-api={u('api/')}>
+    <section style="background:#4A0E12;color:#fff"><div class="w" style="padding-top:36px;padding-bottom:44px">
+      <Breadcrumb items={[['Home', 'index.html'], ['Group trips']]} light />
+      <h1>Group trips</h1>
+      <p style="font-size:18px;margin-top:18px;max-width:640px;opacity:.92">Trips on fixed dates, shared with a small group and led by our team. Pick a date, choose your seats and pay securely on letsgoforacamp.com. Trips close for booking on their own, so what you see here is what is open.</p>
+    </div><div class="kal"></div></section>
+    <section style="padding:40px 0 64px"><div class="w">
+      <div class="gt-list">
+        {trips.map((t) => (
+          <a class="gt-card" href={u(`trip/${t.slug}/`)} data-gt-card data-id={t.id} data-expires={t.expiresAt}>
+            {t.cover && <img src={/^https?:/.test(t.cover) ? t.cover : u(t.cover)} alt={t.title} width={t.coverW} height={t.coverH} loading="lazy" />}
+            <div class="b">
+              <div class="gt-meta"><span class="gt-pill">{fmtRange(t.start, t.end)}</span>{t.location && <span class="gt-pill line">{t.location}</span>}<span class="gt-pill red" data-gt-seats hidden={t.seatsLeft === null}>{t.seatsLeft === 0 ? 'Sold out' : `${t.seatsLeft} seat${t.seatsLeft === 1 ? '' : 's'} left`}</span></div>
+              <h2>{t.title}</h2>
+              <div class="gt-price">{inr(t.fee)} <small>per person</small></div>
+            </div>
+          </a>
+        ))}
+      </div>
+      <div class="gt-empty" data-gt-empty hidden={trips.length > 0}>
+        <b>No group trip is open for booking right now.</b>
+        <p style="margin:8px 0 0">New dates are added often. Tell us what you are looking for and we will suggest a date, or plan a <a href={u('trips.html')}>private trip</a> around your own dates.</p>
+        <div class="cta-row"><a class="btn red" href={u('enquire.html')}>Enquire</a><a class="btn out" href={waLink()} rel="noopener">WhatsApp us</a></div>
+      </div>
+    </div></section>
+  </main>
+  <Footer />
+  <script src={u('assets/js/group-trips.js') + '?v=' + Date.now().toString(36)} defer></script>
+</Base>
