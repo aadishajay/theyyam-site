@@ -6,7 +6,7 @@ description: "What a Kaliyattam and a Perumkaliyattam are, the Kaliyattam festiv
 category: "Festivals"
 readTime: "5 min read"
 author: "Sankeerth"
-date: "2026-11-18"
+date: "2026-12-18"
 toc: true
 hero:
   src: "blog/kaliyattam-2027.jpg"
@@ -76,10 +76,10 @@ Nambram's shrine holds its yearly Kaliyattam over four days, which fall on 24 to
 The Kaliyattam at Kannom runs for three days, 18 to 20 Vrischikam. It opens on the evening of 4 December with a Kaikottikkali, a group song and clapping tradition of the region, and the festival closes on 6 December with a meal shared with everyone who has come. [Find the shrine on Google Maps](https://www.google.com/maps/search/?api=1&query=Kannom+Sree+Vadakkathi+Bhagavathi+Kshetram+Anakkottam+Kannur).
 ::::
 
-::::venue{label="26 and 27 December 2026" img="kaliyattam/chirottidam-2026.jpg" alt="Festival notice for the Chirottidam Devasthanam Kaliyattam Mahotsavam, 26 and 27 December 2026" width=900 height=1188}
-## Chirottidam Devasthanam, Aduthila, Pazhayangadi
+::::venue{label="26 and 27 December 2026" img="kaliyattam/chirottidam-2026.jpg" alt="Festival notice for the Chittothidam Devasthanam Kaliyattam Mahotsavam, 26 and 27 December 2026" width=900 height=1188}
+## Chittothidam Devasthanam, Aduthila, Pazhayangadi
 
-This one is a homecoming. The Chirottidam Kaliyattam, on a Saturday and a Sunday, is the first the place has held in ten years. The Theyyams of the festival are [Kuttichathan](theyyams/kuttichathan.html), [Bhairavan](theyyams/bhairavan.html), [Uchitta](theyyams/uchitta.html), [Pottan](theyyams/pottan.html), [Vishnumoorthi](theyyams/vishnumoorthi.html), Mamballi Bhagavathi and [Thai Paradevatha](theyyams/thai-paradevatha.html). [Find the shrine on Google Maps](https://www.google.com/maps/search/?api=1&query=Chirottidam+Devasthanam+Aduthila+Pazhayangadi).
+This one is a homecoming. The Chittothidam Kaliyattam, on a Saturday and a Sunday, is the first the place has held in ten years. The Theyyams of the festival are [Kuttichathan](theyyams/kuttichathan.html), [Bhairavan](theyyams/bhairavan.html), [Uchitta](theyyams/uchitta.html), [Pottan](theyyams/pottan.html), [Vishnumoorthi](theyyams/vishnumoorthi.html), Mamballi Bhagavathi and [Thai Paradevatha](theyyams/thai-paradevatha.html). [Find the shrine on Google Maps](https://www.google.com/maps/search/?api=1&query=Chittothidam+Devasthanam+Aduthila+Pazhayangadi).
 ::::
 
 ## Kaliyattams we know of in 2027
@@ -90,6 +90,12 @@ Next year's festivals are still being announced, so this list will grow. Dates a
 ## Eramam Sree Pulloor Muchilott Bhagavathi Kshetram (Perumkaliyattam)
 
 A Perumkaliyattam at Eramam, Kannur district, the first at this shrine in 17 years. It is held over four days, which fall on 23 to 26 Dhanu in the Malayalam calendar, and the shrine is dedicated to [Muchilottu Bhagavathi](theyyams/muchilot-bhagavathi.html). Expect a very large gathering. [Find the shrine on Google Maps](https://www.google.com/maps/search/?api=1&query=Eramam+Sree+Pulloor+Muchilott+Bhagavathi+Kshetram+Kannur).
+::::
+
+::::venue{label="31 December 2026 to 2 January 2027"}
+## Kalathil Kavu, Alavil, Kannur (Kaliyattam)
+
+The Kaliyattam Mahotsavam at Kalathil Kavu in Alavil, Kannur district, opens on 31 December 2026 and runs to 2 January 2027. The notice lists the Bhairavan, Shasthappan and Bhagavathi kolams on 1 January and a shared meal on the last day. Please confirm the programme with the shrine. [Find the area on Google Maps](https://www.google.com/maps/search/?api=1&query=Kalathil+Kavu+Alavil+Kannur).
 ::::
 
 ::::venue{label="31 December 2026 to 3 January 2027"}
@@ -164,10 +170,10 @@ The Kaliyattam Mahotsavam at Kavvayi, near Payyannur in Kannur district, is anno
 The Kaliyattam Mahotsavam at Thayineri, near Payyannur in Kannur district, runs for four days from 10 to 13 February, ending with the Thirupurappad on the last day. The notice names Poomaruthan and Madayil Chamundi among the Theyyams. Please check the programme with the shrine. [Find the area on Google Maps](https://www.google.com/maps/search/?api=1&query=Thayineri+Sree+Kurinji+Kshetram+Payyannur).
 ::::
 
-::::venue{label="February 2027"}
-## Anchattuvalam Veerarkavu, Theru, Nileshwar
+::::venue{label="23 and 24 February 2027"}
+## Anchattuvalam Veerarkavu (Anjoottambalam), Theru, Nileshwar
 
-Anchattuvalam Veerarkavu in Nileshwar, Kasaragod district, holds consecration ceremonies from 15 to 18 February 2027, and the Kaliyattam follows in February. It is said to be the first here in two years. The dates of the Kaliyattam itself are not yet confirmed. [Open the location in Google Maps](https://www.google.com/maps/search/?api=1&query=12.25070,75.12880).
+Anchattuvalam Veerarkavu in Nileshwar, Kasaragod district, holds consecration ceremonies from 15 to 18 February 2027, and the Kaliyattam Mahotsavam follows on 23 and 24 February, with the Moovalamkuzhi Chamundi among the Theyyams. It is said to be the first here in two years. The Kaliyattam date comes from a single notice, so please confirm it with the shrine. [Open the location in Google Maps](https://www.google.com/maps/search/?api=1&query=12.25070,75.12880).
 ::::
 
 ::::venue{label="24 to 26 February 2027"}
